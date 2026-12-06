@@ -1,0 +1,145 @@
+{
+  "provider": "nop",
+  "model": null,
+  "tasks": 60,
+  "correct": 0,
+  "accuracy": 0.0,
+  "by_difficulty": {
+    "easy": {
+      "correct": 0,
+      "total": 20,
+      "accuracy": 0.0
+    },
+    "hard": {
+      "correct": 0,
+      "total": 20,
+      "accuracy": 0.0
+    },
+    "medium": {
+      "correct": 0,
+      "total": 20,
+      "accuracy": 0.0
+    }
+  },
+  "by_question_type": {
+    "count_above": {
+      "correct": 0,
+      "total": 11,
+      "accuracy": 0.0
+    },
+    "diff_two": {
+      "correct": 0,
+      "total": 6,
+      "accuracy": 0.0
+    },
+    "max_label": {
+      "correct": 0,
+      "total": 12,
+      "accuracy": 0.0
+    },
+    "max_margin": {
+      "correct": 0,
+      "total": 7,
+      "accuracy": 0.0
+    },
+    "min_label": {
+      "correct": 0,
+      "total": 15,
+      "accuracy": 0.0
+    },
+    "rank_k": {
+      "correct": 0,
+      "total": 4,
+      "accuracy": 0.0
+    },
+    "sum_two": {
+      "correct": 0,
+      "total": 5,
+      "accuracy": 0.0
+    }
+  },
+  "by_orientation": {
+    "h": {
+      "correct": 0,
+      "total": 19,
+      "accuracy": 0.0
+    },
+    "v": {
+      "correct": 0,
+      "total": 41,
+      "accuracy": 0.0
+    }
+  },
+  "by_labels_shown": {
+    "False": {
+      "correct": 0,
+      "total": 40,
+      "accuracy": 0.0
+    },
+    "True": {
+      "correct": 0,
+      "total": 20,
+      "accuracy": 0.0
+    }
+  },
+  "by_truncated_axis": {
+    "False": {
+      "correct": 0,
+      "total": 44,
+      "accuracy": 0.0
+    },
+    "True": {
+      "correct": 0,
+      "total": 16,
+      "accuracy": 0.0
+    }
+  },
+  "by_n_categories": {
+    "10": {
+      "correct": 0,
+      "total": 6,
+      "accuracy": 0.0
+    },
+    "11": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "12": {
+      "correct": 0,
+      "total": 4,
+      "accuracy": 0.0
+    },
+    "4": {
+      "correct": 0,
+      "total": 6,
+      "accuracy": 0.0
+    },
+    "5": {
+      "correct": 0,
+      "total": 14,
+      "accuracy": 0.0
+    },
+    "6": {
+      "correct": 0,
+      "total": 8,
+      "accuracy": 0.0
+    },
+    "7": {
+      "correct": 0,
+      "total": 6,
+      "accuracy": 0.0
+    },
+    "8": {
+      "correct": 0,
+      "total": 6,
+      "accuracy": 0.0
+    },
+    "9": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    }
+  },
+  "api_errors": 0
+}

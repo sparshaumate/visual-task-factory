@@ -1,0 +1,2059 @@
+{
+  "summary": {
+    "total": 60,
+    "passed": 60,
+    "failed": 0,
+    "per_check": {
+      "C1_schema": "60/60",
+      "C2_no_leak": "60/60",
+      "C3_recompute": "60/60",
+      "C4_pixels": "60/60",
+      "C5_end_to_end": "60/60",
+      "C6_margins": "60/60",
+      "C7_text": "60/60"
+    },
+    "max_pixel_error_units": 0.14392324093816455
+  },
+  "tasks": {
+    "vtf-7-000": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Dunmore'} ref={'label': 'Dunmore'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.07"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Dunmore'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.07462686567164667
+    },
+    "vtf-7-001": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 3} ref={'value': 3}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.08"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 3}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.07735583684949887
+    },
+    "vtf-7-002": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Line 9', 'value': 5} ref={'label': 'Line 9', 'value': 5}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.11"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Line 9', 'value': 5}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.1119402985074629
+    },
+    "vtf-7-003": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Line 5'} ref={'label': 'Line 5'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.11"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Line 5'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.1119402985074629
+    },
+    "vtf-7-004": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 70} ref={'value': 70}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.04"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 70}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.04219409282700681
+    },
+    "vtf-7-005": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'South'} ref={'label': 'South'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.08"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'South'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.07735583684949887
+    },
+    "vtf-7-006": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Plant A'} ref={'label': 'Plant A'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.12"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Plant A'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.948"
+        }
+      },
+      "max_pixel_error": 0.11727078891257747
+    },
+    "vtf-7-007": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Line 3'} ref={'label': 'Line 3'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.06"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Line 3'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.05625879043600435
+    },
+    "vtf-7-008": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 95} ref={'value': 95}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.12"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 95}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.11727078891257747
+    },
+    "vtf-7-009": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Lakeview'} ref={'label': 'Lakeview'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.14"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Lakeview'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.962"
+        }
+      },
+      "max_pixel_error": 0.14392324093816455
+    },
+    "vtf-7-010": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 2} ref={'value': 2}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.11"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 2}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.1119402985074629
+    },
+    "vtf-7-011": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 10} ref={'value': 10}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.08"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 10}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.07735583684949887
+    },
+    "vtf-7-012": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 25} ref={'value': 25}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.13"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 25}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.966"
+        }
+      },
+      "max_pixel_error": 0.12793176972282083
+    },
+    "vtf-7-013": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Southwest'} ref={'label': 'Southwest'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.13"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Southwest'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.12793176972281373
+    },
+    "vtf-7-014": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 7} ref={'value': 7}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.14"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 7}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.13859275053304998
+    },
+    "vtf-7-015": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Line 4'} ref={'label': 'Line 4'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.14"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Line 4'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.929"
+        }
+      },
+      "max_pixel_error": 0.14392324093816455
+    },
+    "vtf-7-016": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Line 6', 'value': 10} ref={'label': 'Line 6', 'value': 10}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.14"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Line 6', 'value': 10}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.14392324093816455
+    },
+    "vtf-7-017": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Fairview', 'value': 5} ref={'label': 'Fairview', 'value': 5}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.13"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Fairview', 'value': 5}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.12793176972282083
+    },
+    "vtf-7-018": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Integrations'} ref={'label': 'Integrations'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.11"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Integrations'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.1119402985074629
+    },
+    "vtf-7-019": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Alder'} ref={'label': 'Alder'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.14"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Alder'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.14392324093816455
+    },
+    "vtf-7-020": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 11} ref={'value': 11}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.10"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 11}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.09594882729211918
+    },
+    "vtf-7-021": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 55} ref={'value': 55}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.11"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 55}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.1119402985074629
+    },
+    "vtf-7-022": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Line 7'} ref={'label': 'Line 7'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.10"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Line 7'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.10127931769723375
+    },
+    "vtf-7-023": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Elmhurst', 'value': 10} ref={'label': 'Elmhurst', 'value': 10}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.14"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Elmhurst', 'value': 10}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.13859275053304998
+    },
+    "vtf-7-024": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Search'} ref={'label': 'Search'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.07"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Search'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.07462686567163956
+    },
+    "vtf-7-025": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Central', 'value': 20} ref={'label': 'Central', 'value': 20}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.11"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Central', 'value': 20}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.1119402985074629
+    },
+    "vtf-7-026": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 125} ref={'value': 125}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.06"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 125}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.06329113924050489
+    },
+    "vtf-7-027": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Line 3'} ref={'label': 'Line 3'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.14"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Line 3'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.929"
+        }
+      },
+      "max_pixel_error": 0.14392324093816455
+    },
+    "vtf-7-028": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 4} ref={'value': 4}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.14"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 4}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.14392324093816455
+    },
+    "vtf-7-029": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Line 4', 'value': 10} ref={'label': 'Line 4', 'value': 10}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.07"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Line 4', 'value': 10}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.07032348804501964
+    },
+    "vtf-7-030": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Plant E'} ref={'label': 'Plant E'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.13"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Plant E'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.978"
+        }
+      },
+      "max_pixel_error": 0.12793176972281373
+    },
+    "vtf-7-031": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Plant C'} ref={'label': 'Plant C'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.07"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Plant C'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.07032348804499833
+    },
+    "vtf-7-032": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Lakeview'} ref={'label': 'Lakeview'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.12"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Lakeview'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.11727078891257747
+    },
+    "vtf-7-033": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 35} ref={'value': 35}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.11"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 35}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.1119402985074629
+    },
+    "vtf-7-034": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 3} ref={'value': 3}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.11"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 3}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.1119402985074629
+    },
+    "vtf-7-035": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 1} ref={'value': 1}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.07"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 1}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.07032348804501964
+    },
+    "vtf-7-036": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Privacy'} ref={'label': 'Privacy'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.09"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Privacy'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.991"
+        }
+      },
+      "max_pixel_error": 0.08528784648187582
+    },
+    "vtf-7-037": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Plant C'} ref={'label': 'Plant C'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.05"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Plant C'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.0492264416314967
+    },
+    "vtf-7-038": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 80} ref={'value': 80}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.06"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 80}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.06329113924050489
+    },
+    "vtf-7-039": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 5} ref={'value': 5}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.12"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 5}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.992"
+        }
+      },
+      "max_pixel_error": 0.11727078891257747
+    },
+    "vtf-7-040": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Juniper'} ref={'label': 'Juniper'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.08"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Juniper'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.07735583684949887
+    },
+    "vtf-7-041": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Plant D'} ref={'label': 'Plant D'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.12"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Plant D'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.11727078891257747
+    },
+    "vtf-7-042": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Shipping'} ref={'label': 'Shipping'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.11"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Shipping'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.1119402985074629
+    },
+    "vtf-7-043": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Onboarding'} ref={'label': 'Onboarding'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.10"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Onboarding'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.09594882729211918
+    },
+    "vtf-7-044": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 9} ref={'value': 9}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.14"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 9}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.13859275053304998
+    },
+    "vtf-7-045": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Glenside'} ref={'label': 'Glenside'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.13"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Glenside'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.978"
+        }
+      },
+      "max_pixel_error": 0.12793176972282083
+    },
+    "vtf-7-046": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 6} ref={'value': 6}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.06"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 6}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.05625879043600435
+    },
+    "vtf-7-047": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Dunmore'} ref={'label': 'Dunmore'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.06"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Dunmore'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.06329113924050489
+    },
+    "vtf-7-048": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Juniper'} ref={'label': 'Juniper'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.14"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Juniper'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.993"
+        }
+      },
+      "max_pixel_error": 0.14392324093816455
+    },
+    "vtf-7-049": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'South', 'value': 25} ref={'label': 'South', 'value': 25}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.12"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'South', 'value': 25}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.11727078891257747
+    },
+    "vtf-7-050": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 115} ref={'value': 115}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.08"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 115}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.07735583684949887
+    },
+    "vtf-7-051": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 15} ref={'value': 15}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.09"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 15}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.959"
+        }
+      },
+      "max_pixel_error": 0.08528784648187582
+    },
+    "vtf-7-052": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Glenside'} ref={'label': 'Glenside'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.06"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Glenside'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.06329113924050489
+    },
+    "vtf-7-053": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 2} ref={'value': 2}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.04"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 2}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.04219409282700326
+    },
+    "vtf-7-054": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'West'} ref={'label': 'West'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.14"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'West'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.914"
+        }
+      },
+      "max_pixel_error": 0.14392324093816455
+    },
+    "vtf-7-055": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Plant B'} ref={'label': 'Plant B'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.12"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Plant B'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.11727078891257747
+    },
+    "vtf-7-056": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'value': 125} ref={'value': 125}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.07"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'value': 125}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.07032348804501964
+    },
+    "vtf-7-057": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Line 2'} ref={'label': 'Line 2'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.14"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Line 2'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=0.959"
+        }
+      },
+      "max_pixel_error": 0.14392324093816455
+    },
+    "vtf-7-058": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'East'} ref={'label': 'East'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.08"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'East'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.07735583684949887
+    },
+    "vtf-7-059": {
+      "ok": true,
+      "checks": {
+        "C1_schema": {
+          "ok": true,
+          "detail": ""
+        },
+        "C2_no_leak": {
+          "ok": true,
+          "detail": ""
+        },
+        "C3_recompute": {
+          "ok": true,
+          "detail": "derived={'label': 'Northeast'} ref={'label': 'Northeast'}"
+        },
+        "C4_pixels": {
+          "ok": true,
+          "detail": "max_abs_err=0.11"
+        },
+        "C5_end_to_end": {
+          "ok": true,
+          "detail": "from_pixels={'label': 'Northeast'}"
+        },
+        "C6_margins": {
+          "ok": true,
+          "detail": ""
+        },
+        "C7_text": {
+          "ok": true,
+          "detail": "min_dice_category=1.000 min_dice_value=1.000"
+        }
+      },
+      "max_pixel_error": 0.1119402985074629
+    }
+  }
+}

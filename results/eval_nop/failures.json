@@ -1,0 +1,1029 @@
+[
+  {
+    "id": "vtf-7-000",
+    "difficulty": "easy",
+    "question": "Which category has the highest value?",
+    "truth": {
+      "label": "Dunmore"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_label",
+      "orientation": "v",
+      "n_categories": 4,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-001",
+    "difficulty": "medium",
+    "question": "How many categories have a value above 50?",
+    "truth": {
+      "value": 3
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "count_above",
+      "orientation": "h",
+      "n_categories": 6,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-002",
+    "difficulty": "hard",
+    "question": "Which category has the highest value, and by how much does it exceed the second-highest category?",
+    "truth": {
+      "label": "Line 9",
+      "value": 5
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_margin",
+      "orientation": "v",
+      "n_categories": 10,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-003",
+    "difficulty": "easy",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Line 5"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-004",
+    "difficulty": "medium",
+    "question": "How much higher is the value for Plant D than the value for Plant A?",
+    "truth": {
+      "value": 70
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "diff_two",
+      "orientation": "h",
+      "n_categories": 6,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-005",
+    "difficulty": "hard",
+    "question": "Which category has the third-highest value?",
+    "truth": {
+      "label": "South"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "rank_k",
+      "orientation": "h",
+      "n_categories": 11,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-006",
+    "difficulty": "easy",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Plant A"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-007",
+    "difficulty": "medium",
+    "question": "Which category has the highest value?",
+    "truth": {
+      "label": "Line 3"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_label",
+      "orientation": "h",
+      "n_categories": 7,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-008",
+    "difficulty": "hard",
+    "question": "What is the combined value of Plant G and Plant C?",
+    "truth": {
+      "value": 95
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "sum_two",
+      "orientation": "v",
+      "n_categories": 12,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-009",
+    "difficulty": "easy",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Lakeview"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-010",
+    "difficulty": "medium",
+    "question": "How many categories have a value above 80?",
+    "truth": {
+      "value": 2
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "count_above",
+      "orientation": "v",
+      "n_categories": 8,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-011",
+    "difficulty": "hard",
+    "question": "How many categories have a value above 30?",
+    "truth": {
+      "value": 10
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "count_above",
+      "orientation": "h",
+      "n_categories": 11,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-012",
+    "difficulty": "easy",
+    "question": "How much higher is the value for Southwest than the value for Mountain?",
+    "truth": {
+      "value": 25
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "diff_two",
+      "orientation": "v",
+      "n_categories": 4,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-013",
+    "difficulty": "medium",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Southwest"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "v",
+      "n_categories": 7,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-014",
+    "difficulty": "hard",
+    "question": "How many categories have a value above 60?",
+    "truth": {
+      "value": 7
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "count_above",
+      "orientation": "v",
+      "n_categories": 12,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-015",
+    "difficulty": "easy",
+    "question": "Which category has the highest value?",
+    "truth": {
+      "label": "Line 4"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_label",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-016",
+    "difficulty": "medium",
+    "question": "Which category has the highest value, and by how much does it exceed the second-highest category?",
+    "truth": {
+      "label": "Line 6",
+      "value": 10
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_margin",
+      "orientation": "v",
+      "n_categories": 6,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-017",
+    "difficulty": "hard",
+    "question": "Which category has the highest value, and by how much does it exceed the second-highest category?",
+    "truth": {
+      "label": "Fairview",
+      "value": 5
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_margin",
+      "orientation": "v",
+      "n_categories": 10,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-018",
+    "difficulty": "easy",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Integrations"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-019",
+    "difficulty": "medium",
+    "question": "Which category has the highest value?",
+    "truth": {
+      "label": "Alder"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_label",
+      "orientation": "v",
+      "n_categories": 6,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-020",
+    "difficulty": "hard",
+    "question": "How many categories have a value above 35?",
+    "truth": {
+      "value": 11
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "count_above",
+      "orientation": "v",
+      "n_categories": 11,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-021",
+    "difficulty": "easy",
+    "question": "How much higher is the value for Line 2 than the value for Line 1?",
+    "truth": {
+      "value": 55
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "diff_two",
+      "orientation": "v",
+      "n_categories": 4,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-022",
+    "difficulty": "medium",
+    "question": "Which category has the second-highest value?",
+    "truth": {
+      "label": "Line 7"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "rank_k",
+      "orientation": "v",
+      "n_categories": 8,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-023",
+    "difficulty": "hard",
+    "question": "Which category has the highest value, and by how much does it exceed the second-highest category?",
+    "truth": {
+      "label": "Elmhurst",
+      "value": 10
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_margin",
+      "orientation": "v",
+      "n_categories": 11,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-024",
+    "difficulty": "easy",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Search"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "v",
+      "n_categories": 4,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-025",
+    "difficulty": "medium",
+    "question": "Which category has the highest value, and by how much does it exceed the second-highest category?",
+    "truth": {
+      "label": "Central",
+      "value": 20
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_margin",
+      "orientation": "v",
+      "n_categories": 7,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-026",
+    "difficulty": "hard",
+    "question": "What is the combined value of Dunmore and Elmhurst?",
+    "truth": {
+      "value": 125
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "sum_two",
+      "orientation": "h",
+      "n_categories": 10,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-027",
+    "difficulty": "easy",
+    "question": "Which category has the highest value?",
+    "truth": {
+      "label": "Line 3"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_label",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-028",
+    "difficulty": "medium",
+    "question": "How many categories have a value above 20?",
+    "truth": {
+      "value": 4
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "count_above",
+      "orientation": "v",
+      "n_categories": 6,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-029",
+    "difficulty": "hard",
+    "question": "Which category has the highest value, and by how much does it exceed the second-highest category?",
+    "truth": {
+      "label": "Line 4",
+      "value": 10
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_margin",
+      "orientation": "h",
+      "n_categories": 9,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-030",
+    "difficulty": "easy",
+    "question": "Which category has the highest value?",
+    "truth": {
+      "label": "Plant E"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_label",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-031",
+    "difficulty": "medium",
+    "question": "Which category has the highest value?",
+    "truth": {
+      "label": "Plant C"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_label",
+      "orientation": "h",
+      "n_categories": 6,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-032",
+    "difficulty": "hard",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Lakeview"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "v",
+      "n_categories": 12,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-033",
+    "difficulty": "easy",
+    "question": "How much higher is the value for Plant B than the value for Plant D?",
+    "truth": {
+      "value": 35
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "diff_two",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-034",
+    "difficulty": "medium",
+    "question": "How many categories have a value above 70?",
+    "truth": {
+      "value": 3
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "count_above",
+      "orientation": "v",
+      "n_categories": 7,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-035",
+    "difficulty": "hard",
+    "question": "How many categories have a value above 90?",
+    "truth": {
+      "value": 1
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "count_above",
+      "orientation": "h",
+      "n_categories": 11,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-036",
+    "difficulty": "easy",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Privacy"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-037",
+    "difficulty": "medium",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Plant C"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "h",
+      "n_categories": 6,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-038",
+    "difficulty": "hard",
+    "question": "What is the combined value of Plant E and Plant L?",
+    "truth": {
+      "value": 80
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "sum_two",
+      "orientation": "h",
+      "n_categories": 11,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-039",
+    "difficulty": "easy",
+    "question": "How much higher is the value for Login than the value for Billing?",
+    "truth": {
+      "value": 5
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "diff_two",
+      "orientation": "v",
+      "n_categories": 4,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-040",
+    "difficulty": "medium",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Juniper"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "h",
+      "n_categories": 8,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-041",
+    "difficulty": "hard",
+    "question": "Which category has the third-highest value?",
+    "truth": {
+      "label": "Plant D"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "rank_k",
+      "orientation": "v",
+      "n_categories": 10,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-042",
+    "difficulty": "easy",
+    "question": "Which category has the highest value?",
+    "truth": {
+      "label": "Shipping"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_label",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-043",
+    "difficulty": "medium",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Onboarding"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "v",
+      "n_categories": 7,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-044",
+    "difficulty": "hard",
+    "question": "How many categories have a value above 10?",
+    "truth": {
+      "value": 9
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "count_above",
+      "orientation": "v",
+      "n_categories": 9,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-045",
+    "difficulty": "easy",
+    "question": "Which category has the highest value?",
+    "truth": {
+      "label": "Glenside"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_label",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-046",
+    "difficulty": "medium",
+    "question": "How many categories have a value above 40?",
+    "truth": {
+      "value": 6
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "count_above",
+      "orientation": "h",
+      "n_categories": 7,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-047",
+    "difficulty": "hard",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Dunmore"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "h",
+      "n_categories": 11,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-048",
+    "difficulty": "easy",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Juniper"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "v",
+      "n_categories": 4,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-049",
+    "difficulty": "medium",
+    "question": "Which category has the highest value, and by how much does it exceed the second-highest category?",
+    "truth": {
+      "label": "South",
+      "value": 25
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_margin",
+      "orientation": "v",
+      "n_categories": 8,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-050",
+    "difficulty": "hard",
+    "question": "What is the combined value of Line 4 and Line 7?",
+    "truth": {
+      "value": 115
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "sum_two",
+      "orientation": "h",
+      "n_categories": 10,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-051",
+    "difficulty": "easy",
+    "question": "How much higher is the value for Southwest than the value for Coastal?",
+    "truth": {
+      "value": 15
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "diff_two",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-052",
+    "difficulty": "medium",
+    "question": "Which category has the second-highest value?",
+    "truth": {
+      "label": "Glenside"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "rank_k",
+      "orientation": "h",
+      "n_categories": 8,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-053",
+    "difficulty": "hard",
+    "question": "How many categories have a value above 80?",
+    "truth": {
+      "value": 2
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "count_above",
+      "orientation": "h",
+      "n_categories": 11,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  },
+  {
+    "id": "vtf-7-054",
+    "difficulty": "easy",
+    "question": "Which category has the highest value?",
+    "truth": {
+      "label": "West"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_label",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-055",
+    "difficulty": "medium",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Plant B"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "v",
+      "n_categories": 6,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-056",
+    "difficulty": "hard",
+    "question": "What is the combined value of Line 3 and Line 4?",
+    "truth": {
+      "value": 125
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "sum_two",
+      "orientation": "h",
+      "n_categories": 10,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-057",
+    "difficulty": "easy",
+    "question": "Which category has the highest value?",
+    "truth": {
+      "label": "Line 2"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_label",
+      "orientation": "v",
+      "n_categories": 5,
+      "labels_shown": true,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-058",
+    "difficulty": "medium",
+    "question": "Which category has the highest value?",
+    "truth": {
+      "label": "East"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "max_label",
+      "orientation": "h",
+      "n_categories": 8,
+      "labels_shown": false,
+      "truncated_axis": false
+    }
+  },
+  {
+    "id": "vtf-7-059",
+    "difficulty": "hard",
+    "question": "Which category has the lowest value?",
+    "truth": {
+      "label": "Northeast"
+    },
+    "predicted": null,
+    "raw": "",
+    "features": {
+      "question_type": "min_label",
+      "orientation": "v",
+      "n_categories": 12,
+      "labels_shown": false,
+      "truncated_axis": true
+    }
+  }
+]

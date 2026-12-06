@@ -1,0 +1,32 @@
+{
+  "mutants_generated": 247,
+  "mutants_killed": 247,
+  "mutation_score": 1.0,
+  "by_mutation": {
+    "label_swap": {
+      "generated": 38,
+      "killed": 38,
+      "survivors": []
+    },
+    "value_shift": {
+      "generated": 29,
+      "killed": 29,
+      "survivors": []
+    },
+    "data_corrupt": {
+      "generated": 60,
+      "killed": 60,
+      "survivors": []
+    },
+    "category_swap": {
+      "generated": 60,
+      "killed": 60,
+      "survivors": []
+    },
+    "image_swap": {
+      "generated": 60,
+      "killed": 60,
+      "survivors": []
+    }
+  }
+}
