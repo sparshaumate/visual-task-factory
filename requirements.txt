@@ -1,0 +1,6 @@
+matplotlib>=3.8
+numpy>=1.26
+pillow>=10.0
+anthropic>=0.40   # only for --provider anthropic
+openai>=1.40      # only for --provider openai
+pytest>=8.0
